@@ -1,0 +1,22 @@
+[
+    {
+        "id": 1,
+        "nombre": "Bebidas",
+        "descripcion": "Bebidas frías y calientes"
+    },
+    {
+        "id": 2,
+        "nombre": "Entradas",
+        "descripcion": "Aperitivos y entradas"
+    },
+    {
+        "id": 3,
+        "nombre": "Platos Principales",
+        "descripcion": "Platos fuertes"
+    },
+    {
+        "id": 4,
+        "nombre": "Postres",
+        "descripcion": "Dulces y postres"
+    }
+]

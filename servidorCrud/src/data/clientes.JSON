@@ -1,0 +1,16 @@
+[
+    {
+        "id": 1,
+        "nombre": "Juan Pérez Actualizado",
+        "telefono": "555-4321",
+        "email": "juan.nuevo@email.com",
+        "direccion": "Calle Principal 123, Piso 2"
+    },
+    {
+        "id": 2,
+        "nombre": "María García",
+        "telefono": "555-5678",
+        "email": "maria@email.com",
+        "direccion": "Avenida Central 456"
+    }
+]

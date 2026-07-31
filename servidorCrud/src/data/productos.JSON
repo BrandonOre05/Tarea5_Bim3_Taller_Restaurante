@@ -1,0 +1,50 @@
+[
+    {
+        "id": 1,
+        "nombre": "Coca-Cola",
+        "descripcion": "Refresco de cola 355ml",
+        "precio": 15.00,
+        "categoriaId": 1,
+        "disponible": true
+    },
+    {
+        "id": 2,
+        "nombre": "Agua Mineral",
+        "descripcion": "Agua mineral sin gas 500ml",
+        "precio": 10.00,
+        "categoriaId": 1,
+        "disponible": true
+    },
+    {
+        "id": 3,
+        "nombre": "Papas Fritas",
+        "descripcion": "Papas fritas con salsa especial",
+        "precio": 25.00,
+        "categoriaId": 2,
+        "disponible": true
+    },
+    {
+        "id": 4,
+        "nombre": "Hamburguesa",
+        "descripcion": "Hamburguesa con queso y vegetales",
+        "precio": 45.00,
+        "categoriaId": 3,
+        "disponible": true
+    },
+    {
+        "id": 5,
+        "nombre": "Pizza Margarita",
+        "descripcion": "Pizza con salsa de tomate y queso",
+        "precio": 60.00,
+        "categoriaId": 3,
+        "disponible": true
+    },
+    {
+        "id": 6,
+        "nombre": "Helado",
+        "descripcion": "Helado de vainilla con chocolate",
+        "precio": 20.00,
+        "categoriaId": 4,
+        "disponible": true
+    }
+]

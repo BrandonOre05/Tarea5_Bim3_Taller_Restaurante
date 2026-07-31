@@ -1,0 +1,57 @@
+import { createServer } from "node:http";
+import { router } from "../router/router.js";
+
+const servidor = createServer(async (req, res) => {
+    await router(req, res);
+});
+
+servidor.listen(3000, () => {
+    console.log("\n==================================================");
+    console.log("🍽️  API RESTAURANTE - Servidor HTTP Iniciado");
+    console.log("📍 http://localhost:3000");
+    console.log("\n📋 ENDPOINTS DISPONIBLES:");
+    console.log("\n👤 Clientes:");
+    console.log("  GET  /clientes");
+    console.log("  POST /clientes");
+    console.log("  GET  /clientes/buscar/:id");
+    console.log("  PUT  /clientes");
+    console.log("  DELETE /clientes/delete/:id");
+    console.log("\n🪑 Mesas:");
+    console.log("  GET  /mesas");
+    console.log("  POST /mesas");
+    console.log("  GET  /mesas/buscar/:id");
+    console.log("  PUT  /mesas");
+    console.log("  DELETE /mesas/delete/:id");
+    console.log("  PUT  /mesas/estado/:id");
+    console.log("\n📂 Categorías:");
+    console.log("  GET  /categorias");
+    console.log("  POST /categorias");
+    console.log("  GET  /categorias/buscar/:id");
+    console.log("  PUT  /categorias");
+    console.log("  DELETE /categorias/delete/:id");
+    console.log("\n📦 Productos:");
+    console.log("  GET  /productos");
+    console.log("  GET  /productos/categoria/:categoriaId");
+    console.log("  POST /productos");
+    console.log("  GET  /productos/buscar/:id");
+    console.log("  PUT  /productos");
+    console.log("  DELETE /productos/delete/:id");
+    console.log("\n🧾 Pedidos:");
+    console.log("  GET  /pedidos");
+    console.log("  GET  /pedidos/abiertos");
+    console.log("  GET  /pedidos/mesa/:mesaId");
+    console.log("  GET  /pedidos/cliente/:clienteId");
+    console.log("  POST /pedidos (Abrir pedido)");
+    console.log("  GET  /pedidos/buscar/:id");
+    console.log("  PUT  /pedidos/estado/:id");
+    console.log("  POST /pedidos/detalles (Agregar producto)");
+    console.log("  GET  /pedidos/detalles/:pedidoId");
+    console.log("  PUT  /pedidos/detalles");
+    console.log("  DELETE /pedidos/detalles/delete/:id");
+    console.log("  POST /pedidos/pagar (Cerrar y pagar)");
+    console.log("  POST /pedidos/dividir/:pedidoId");
+    console.log("\n📊 Reportes:");
+    console.log("  GET  /reportes/ventas?fechaInicio=YYYY-MM-DD&fechaFin=YYYY-MM-DD");
+    console.log("  GET  /reportes/mas-vendidos");
+    console.log("==================================================");
+});

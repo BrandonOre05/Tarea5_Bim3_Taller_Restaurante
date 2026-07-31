@@ -1,0 +1,1 @@
+export type EstadoPedido = "ABIERTO" | "EN_PREPARACION" | "LISTO" | "PAGADO" | "CANCELADO";
